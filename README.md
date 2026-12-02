@@ -48,16 +48,18 @@ There is also an upgrade wizard for the Installer to execute the same functional
 
 As TYPO3 Core, _masi_ is licensed under GPL2 or later. See the LICENSE file for more details.
 
+## Credits
 
-## Background, Authors & Further Maintenance
+masi was created by Benni Mack and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=masi&utm_medium=readme), Stuttgart, Germany.
 
-This extension was created as a show-case on what you can do with one magic hook for TYPO3 v10 and customize
-so many things.
+It started as a show-case on what you can do with one magic hook for TYPO3 v10 and customize
+so many things. TYPO3 community often requests functionality, which can be put in small and efficient
+extensions, and _masi_ does exactly that, without having to burden everything into TYPO3 Core.
 
-TYPO3 community often requests functionality, which can be put in small and efficient extensions, and _masi_ does
-exactly that, without having to burden everything into TYPO3 Core.
+Thanks to Martin Kutschker for his support.
 
-_masi_ was initially created by Benni Mack in 2019, for [b13, Stuttgart](https://b13.com), with the nice support from
-Martin Kutschker.
-
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
+[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=masi&utm_medium=readme)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
