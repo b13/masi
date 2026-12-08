@@ -51,7 +51,7 @@ As TYPO3 Core, _masi_ is licensed under GPL2 or later. See the LICENSE file for 
 ## Credits
 
 masi was created by Benni Mack and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=masi&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=masi), Stuttgart, Germany.
 
 It started as a show-case on what you can do with one magic hook for TYPO3 v10 and customize
 so many things. TYPO3 community often requests functionality, which can be put in small and efficient
@@ -59,7 +59,7 @@ extensions, and _masi_ does exactly that, without having to burden everything in
 
 Thanks to Martin Kutschker for his support.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=masi&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=masi)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
