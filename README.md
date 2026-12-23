@@ -1,10 +1,10 @@
 # masi - Extend TYPO3's URL Handling
 
-Masi is the missing piece for the people who want to customize _everything_ when generating URLs in TYPO3 v10+.
+Masi is the missing piece for the people who want to customize _everything_ when generating URLs in TYPO3.
 
 ## Features
 
-1. TYPO3 v10 skips pages of type "SysFolder" and "Spacers" by default when generating the URL of subpages. _masi_ includes them by default!
+1. TYPO3 skips pages of type "SysFolder" and "Spacers" by default when generating the URL of subpages. _masi_ includes them by default!
 
 2. _masi_ also ships with a new checkbox for pages, to exclude a certain page slug when generating subpages. This way, you can exclude only certain SysFolders.
 
@@ -36,7 +36,7 @@ Of course, all the values within the "slug" field can be changed by the editor, 
 
 Use it via `composer req b13/masi` or install the Extension `masi` from the TYPO3 Extension Repository.
 
-_masi_ requires TYPO3 v10.4.0 or later.
+_masi_ supports TYPO3 v12.4, v13.4, and v14, and requires PHP 8.1+.
 
 If you want to migrate from RealURL, execute this one-time command as long as the database field `pages.tx_realurl_exclude` exists, and transfers the data to `pages.exclude_slug_for_subpages`:
 
