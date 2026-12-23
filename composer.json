@@ -10,7 +10,7 @@
     }
   ],
   "description": "TYPO3 Extend URL generation to optionally include storage folders.",
-  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=masi",
+  "homepage": "https://b13.com/typo3-extensions/clean-urls?utm_source=packagist&utm_medium=referral&utm_campaign=masi#masi",
   "license": ["GPL-2.0-or-later"],
   "require": {
     "php": "^8.1",
@@ -31,7 +31,7 @@
   ],
   "support": {
     "issues": "https://github.com/b13/masi/issues",
-    "docs": "https://github.com/b13/masi#readme",
+    "docs": "https://b13.com/typo3-extensions/clean-urls?utm_source=packagist&utm_medium=referral&utm_campaign=masi#masi",
     "source": "https://github.com/b13/masi"
   },
   "autoload": {
